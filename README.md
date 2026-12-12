@@ -31,6 +31,26 @@ The simulation introduced me to vulnerability management, cybersecurity research
 - Security Advisory Writing
 - Cryptography Fundamentals
 
+  ## Python Implementation
+
+An independent Python utility demonstrating encrypted ZIP file recovery using a known password.
+
+### Features
+
+- ZIP archive handling
+- Secure password input
+- Exception handling
+- Controlled file extraction
+- File recovery using Python standard libraries
+
+[View Python Source Code](python/zip_recovery.py)
+
+### Usage
+
+Run `python python/zip_recovery.py` and enter the ZIP file path and its password.
+
+This utility is intended for educational purposes and authorized file recovery.
+
 ## Research References
 
 - [CISA Log4Shell Advisory](https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-356a)
